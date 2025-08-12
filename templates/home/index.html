@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="hero-section py-5 bg-primary text-white text-center">
+    <div class="container">
+        <h1 class="display-4">{{ welcome_message }}</h1>
+        <p class="lead">Join {{ gym_name }} today and start your fitness journey!</p>
+        <a href="{% url 'plan_list' %}" class="btn btn-light btn-lg">View Plans</a>
+    </div>
+</div>
+
+<div class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 text-center mb-4">
+                <i class="fas fa-dumbbell fa-3x text-primary mb-3"></i>
+                <h4>Modern Equipment</h4>
+                <p>State-of-the-art fitness equipment for all your workout needs</p>
+            </div>
+            <div class="col-md-4 text-center mb-4">
+                <i class="fas fa-user-graduate fa-3x text-primary mb-3"></i>
+                <h4>Expert Trainers</h4>
+                <p>Certified personal trainers to guide you every step</p>
+            </div>
+            <div class="col-md-4 text-center mb-4">
+                <i class="fas fa-clock fa-3x text-primary mb-3"></i>
+                <h4>Flexible Hours</h4>
+                <p>24/7 access to accommodate your busy schedule</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
